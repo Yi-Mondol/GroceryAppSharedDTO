@@ -1,0 +1,5 @@
+OTP_HMAC_SECRET=zWFNeNYJ1ALvjw1ck9DjbcqIVbg1iIVYod2fdrRAdY0=
+GMAIL_USERNAME=yimondol22@gmail.com
+GMAIL_APP_PASSWORD=laoz yhym duim nwdz
+GMAIL_FROM=yimondol22@gmail.com
+JWT_SECRET=Zdla42UPeKPTIjm34VimYebYTTMT74aAOM+9e3Lv7bw=
